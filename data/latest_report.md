@@ -1,26 +1,21 @@
-DAILY MARKET PULSE | 28 Nov 2026
+DAILY MARKET PULSE | 30 Nov 2026
 
 Markets at a glance
 
-India indices:
-• Nifty 50: 25,607.20 (-1.07%)
-• Sensex: 83,339.26 (-1.17%)
-• Nifty Bank: 63,040.90 (-0.78%)
-
 US indices:
-• S&P 500: 7,297.49 (+1.60%)
-• Nasdaq Composite: 24,129.50 (+2.31%)
-• Dow Jones: 50,774.94 (+1.18%)
+• S&P 500: 7,344.73 (+0.65%)
+• Nasdaq Composite: 24,479.21 (+1.45%)
+• Dow Jones: 50,823.73 (+0.10%)
 
 Commodities:
-• Gold futures: 3,668.50 (+3.75%)
-• Silver futures: 43.70 (+9.11%)
-• WTI crude futures: 83.08 (-0.72%)
-• Brent crude futures: 90.84 (-3.98%)
+• Gold futures: 3,650.30 (+0.29%)
+• Silver futures: 43.19 (+0.04%)
+• WTI crude futures: 82.39 (-0.83%)
+• Brent crude futures: 88.00 (-7.80%)
 
 Currencies:
-• USD/INR indicative: 92.45 (+0.23%)
-• US Dollar Index: 104.01 (+0.33%)
+• USD/INR indicative: 92.29 (-0.17%)
+• US Dollar Index: 104.42 (+0.40%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
