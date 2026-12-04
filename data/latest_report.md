@@ -1,26 +1,21 @@
-DAILY MARKET PULSE | 03 Dec 2026
+DAILY MARKET PULSE | 04 Dec 2026
 
 Markets at a glance
 
 India indices:
-• Nifty 50: 25,648.50 (-0.08%)
-• Sensex: 83,367.37 (-0.31%)
-• Nifty Bank: 63,275.70 (-0.80%)
-
-US indices:
-• S&P 500: 7,405.98 (+0.06%)
-• Nasdaq Composite: 24,773.02 (+0.34%)
-• Dow Jones: 51,156.87 (-0.20%)
+• Nifty 50: 25,698.90 (+0.20%)
+• Sensex: 83,796.94 (+0.52%)
+• Nifty Bank: 64,118.75 (+1.33%)
 
 Commodities:
-• Gold futures: 3,769.10 (+2.44%)
-• Silver futures: 46.24 (+4.54%)
-• WTI crude futures: 84.25 (-3.15%)
-• Brent crude futures: 90.07 (-5.52%)
+• Gold futures: 3,668.50 (-2.72%)
+• Silver futures: 43.56 (-5.15%)
+• WTI crude futures: 82.53 (-2.17%)
+• Brent crude futures: 90.65 (-2.46%)
 
 Currencies:
-• USD/INR indicative: 92.87 (+0.38%)
-• US Dollar Index: 105.08 (+0.23%)
+• USD/INR indicative: 92.97 (-0.02%)
+• US Dollar Index: 105.23 (+0.18%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
