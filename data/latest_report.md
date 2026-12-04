@@ -7,15 +7,20 @@ India indices:
 • Sensex: 83,796.94 (+0.52%)
 • Nifty Bank: 64,118.75 (+1.33%)
 
+US indices:
+• S&P 500: 7,305.64 (-1.35%)
+• Nasdaq Composite: 24,225.26 (-2.21%)
+• Dow Jones: 50,870.82 (-0.56%)
+
 Commodities:
-• Gold futures: 3,668.50 (-2.72%)
-• Silver futures: 43.56 (-5.15%)
-• WTI crude futures: 82.53 (-2.17%)
-• Brent crude futures: 90.65 (-2.46%)
+• Gold futures: 3,813.40 (+1.13%)
+• Silver futures: 46.60 (+1.48%)
+• WTI crude futures: 83.12 (-1.47%)
+• Brent crude futures: 91.60 (-1.44%)
 
 Currencies:
-• USD/INR indicative: 92.97 (-0.02%)
-• US Dollar Index: 105.23 (+0.18%)
+• USD/INR indicative: 92.96 (-0.03%)
+• US Dollar Index: 104.92 (-0.12%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
