@@ -2,8 +2,20 @@ DAILY MARKET PULSE | 08 Dec 2026
 
 Markets at a glance
 
+India indices:
+• Nifty 50: 26,035.25 (+0.44%)
+• Sensex: 84,917.49 (+0.52%)
+• Nifty Bank: 64,206.75 (-0.09%)
+
+Commodities:
+• Gold futures: 3,814.70 (+0.79%)
+• Silver futures: 46.04 (+3.15%)
+• WTI crude futures: 81.08 (-0.63%)
+• Brent crude futures: 89.41 (-0.53%)
+
 Currencies:
-• USD/INR indicative: 92.71 (-0.28%)
+• USD/INR indicative: 92.61 (-0.39%)
+• US Dollar Index: 104.63 (-0.01%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
