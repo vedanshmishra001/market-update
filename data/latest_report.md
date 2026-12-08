@@ -1,26 +1,9 @@
-DAILY MARKET PULSE | 05 Dec 2026
+DAILY MARKET PULSE | 08 Dec 2026
 
 Markets at a glance
 
-India indices:
-• Nifty 50: 25,698.90 (+0.20%)
-• Sensex: 83,796.94 (+0.52%)
-• Nifty Bank: 64,118.75 (+1.33%)
-
-US indices:
-• S&P 500: 7,297.07 (-1.47%)
-• Nasdaq Composite: 24,186.78 (-2.37%)
-• Dow Jones: 50,760.79 (-0.77%)
-
-Commodities:
-• Gold futures: 3,820.10 (+1.30%)
-• Silver futures: 46.50 (+1.25%)
-• WTI crude futures: 83.07 (-1.53%)
-• Brent crude futures: 91.44 (-1.61%)
-
 Currencies:
-• USD/INR indicative: 92.25 (-0.79%)
-• US Dollar Index: 104.90 (-0.14%)
+• USD/INR indicative: 92.71 (-0.28%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
