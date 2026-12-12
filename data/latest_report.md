@@ -1,21 +1,9 @@
-DAILY MARKET PULSE | 11 Dec 2026
+DAILY MARKET PULSE | 12 Dec 2026
 
 Markets at a glance
 
-India indices:
-• Nifty 50: 25,921.80 (+0.79%)
-• Sensex: 84,605.19 (+0.91%)
-• Nifty Bank: 64,552.90 (+1.07%)
-
-Commodities:
-• Gold futures: 3,752.20 (+0.17%)
-• Silver futures: 44.17 (+0.62%)
-• WTI crude futures: 77.09 (-5.88%)
-• Brent crude futures: 83.13 (-7.82%)
-
 Currencies:
-• USD/INR indicative: 92.42 (-0.08%)
-• US Dollar Index: 105.10 (-0.54%)
+• USD/INR indicative: 92.42 (-0.35%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
