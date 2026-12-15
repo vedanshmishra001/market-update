@@ -3,19 +3,24 @@ DAILY MARKET PULSE | 15 Dec 2026
 Markets at a glance
 
 India indices:
-• Nifty 50: 25,955.35 (+0.09%)
-• Sensex: 84,666.76 (+0.08%)
-• Nifty Bank: 64,230.15 (-0.25%)
+• Nifty 50: 25,900.60 (-0.12%)
+• Sensex: 84,489.31 (-0.13%)
+• Nifty Bank: 64,081.75 (-0.48%)
+
+US indices:
+• S&P 500: 6,962.70 (-0.31%)
+• Nasdaq Composite: 23,334.12 (+0.11%)
+• Dow Jones: 48,137.55 (-0.75%)
 
 Commodities:
-• Gold futures: 3,726.90 (+1.01%)
-• Silver futures: 42.89 (+2.78%)
-• WTI crude futures: 77.81 (+0.37%)
-• Brent crude futures: 84.94 (+0.19%)
+• Gold futures: 3,715.60 (+0.70%)
+• Silver futures: 43.03 (+3.12%)
+• WTI crude futures: 76.52 (-1.29%)
+• Brent crude futures: 82.39 (-2.82%)
 
 Currencies:
-• USD/INR indicative: 92.07 (-0.33%)
-• US Dollar Index: 105.94 (+0.02%)
+• USD/INR indicative: 91.98 (-0.43%)
+• US Dollar Index: 105.93 (+0.01%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
