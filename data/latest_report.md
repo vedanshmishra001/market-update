@@ -3,12 +3,19 @@ DAILY MARKET PULSE | 16 Dec 2026
 Markets at a glance
 
 India indices:
-• Nifty 50: 25,799.45 (-0.51%)
-• Sensex: 83,943.72 (-0.78%)
-• Nifty Bank: 63,539.85 (-1.32%)
+• Nifty 50: 25,669.15 (-1.01%)
+• Sensex: 83,570.04 (-1.22%)
+• Nifty Bank: 63,277.60 (-1.73%)
+
+Commodities:
+• Gold futures: 3,677.20 (-1.63%)
+• Silver futures: 42.13 (-1.87%)
+• WTI crude futures: 76.24 (+0.21%)
+• Brent crude futures: 82.12 (-1.26%)
 
 Currencies:
-• USD/INR indicative: 92.05 (-0.14%)
+• USD/INR indicative: 92.10 (-0.09%)
+• US Dollar Index: 106.26 (+0.32%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
