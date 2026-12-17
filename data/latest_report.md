@@ -3,24 +3,24 @@ DAILY MARKET PULSE | 17 Dec 2026
 Markets at a glance
 
 India indices:
-• Nifty 50: 25,669.15 (-1.01%)
-• Sensex: 83,570.04 (-1.22%)
-• Nifty Bank: 63,277.60 (-1.73%)
+• Nifty 50: 25,660.25 (-0.03%)
+• Sensex: 83,527.41 (-0.01%)
+• Nifty Bank: 63,579.75 (+0.52%)
 
 US indices:
-• S&P 500: 6,974.08 (+1.17%)
-• Nasdaq Composite: 23,448.50 (+1.48%)
-• Dow Jones: 47,916.42 (+0.43%)
+• S&P 500: 7,171.95 (+2.84%)
+• Nasdaq Composite: 24,311.22 (+3.68%)
+• Dow Jones: 48,865.85 (+1.98%)
 
 Commodities:
-• Gold futures: 3,690.70 (-1.27%)
-• Silver futures: 42.86 (-0.18%)
-• WTI crude futures: 79.16 (+4.05%)
-• Brent crude futures: 85.35 (+2.62%)
+• Gold futures: 3,698.40 (+1.64%)
+• Silver futures: 43.24 (+4.48%)
+• WTI crude futures: 81.07 (+3.48%)
+• Brent crude futures: 87.49 (+1.52%)
 
 Currencies:
-• USD/INR indicative: 92.01 (-0.19%)
-• US Dollar Index: 106.49 (+0.72%)
+• USD/INR indicative: 92.28 (+0.30%)
+• US Dollar Index: 106.19 (-0.40%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
