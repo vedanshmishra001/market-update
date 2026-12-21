@@ -1,9 +1,21 @@
-DAILY MARKET PULSE | 19 Dec 2026
+DAILY MARKET PULSE | 21 Dec 2026
 
 Markets at a glance
 
+US indices:
+• S&P 500: 7,337.84 (+0.50%)
+• Nasdaq Composite: 24,953.84 (+0.26%)
+• Dow Jones: 49,775.49 (+0.41%)
+
+Commodities:
+• Gold futures: 3,636.10 (-1.14%)
+• Silver futures: 42.28 (-1.08%)
+• WTI crude futures: 81.53 (+0.34%)
+• Brent crude futures: 88.54 (-1.64%)
+
 Currencies:
-• USD/INR indicative: 92.29 (-0.00%)
+• USD/INR indicative: 92.36 (+0.07%)
+• US Dollar Index: 106.16 (-0.12%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
