@@ -1,21 +1,26 @@
-DAILY MARKET PULSE | 21 Dec 2026
+DAILY MARKET PULSE | 22 Dec 2026
 
 Markets at a glance
 
+India indices:
+• Nifty 50: 25,562.55 (-0.65%)
+• Sensex: 83,277.82 (-0.45%)
+• Nifty Bank: 62,906.95 (-1.57%)
+
 US indices:
-• S&P 500: 7,337.84 (+0.50%)
-• Nasdaq Composite: 24,953.84 (+0.26%)
-• Dow Jones: 49,775.49 (+0.41%)
+• S&P 500: 7,349.16 (+0.66%)
+• Nasdaq Composite: 25,017.28 (+0.52%)
+• Dow Jones: 49,799.83 (+0.45%)
 
 Commodities:
-• Gold futures: 3,636.10 (-1.14%)
-• Silver futures: 42.28 (-1.08%)
-• WTI crude futures: 81.53 (+0.34%)
-• Brent crude futures: 88.54 (-1.64%)
+• Gold futures: 3,629.60 (-1.31%)
+• Silver futures: 42.24 (-1.20%)
+• WTI crude futures: 81.51 (+0.32%)
+• Brent crude futures: 88.51 (-1.68%)
 
 Currencies:
-• USD/INR indicative: 92.36 (+0.07%)
-• US Dollar Index: 106.16 (-0.12%)
+• USD/INR indicative: 92.30 (+0.01%)
+• US Dollar Index: 106.26 (-0.03%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
