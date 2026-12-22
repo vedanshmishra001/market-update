@@ -3,24 +3,24 @@ DAILY MARKET PULSE | 22 Dec 2026
 Markets at a glance
 
 India indices:
-• Nifty 50: 25,562.55 (-0.65%)
-• Sensex: 83,277.82 (-0.45%)
-• Nifty Bank: 62,906.95 (-1.57%)
+• Nifty 50: 25,465.20 (-0.38%)
+• Sensex: 82,756.25 (-0.63%)
+• Nifty Bank: 62,739.00 (-0.27%)
 
 US indices:
-• S&P 500: 7,349.16 (+0.66%)
-• Nasdaq Composite: 25,017.28 (+0.52%)
-• Dow Jones: 49,799.83 (+0.45%)
+• S&P 500: 7,293.02 (-0.76%)
+• Nasdaq Composite: 24,629.62 (-1.55%)
+• Dow Jones: 49,666.45 (-0.27%)
 
 Commodities:
-• Gold futures: 3,629.60 (-1.31%)
-• Silver futures: 42.24 (-1.20%)
-• WTI crude futures: 81.51 (+0.32%)
-• Brent crude futures: 88.51 (-1.68%)
+• Gold futures: 3,604.40 (-0.87%)
+• Silver futures: 41.26 (-1.59%)
+• WTI crude futures: 84.38 (+2.98%)
+• Brent crude futures: 91.25 (+0.71%)
 
 Currencies:
-• USD/INR indicative: 92.30 (+0.01%)
-• US Dollar Index: 106.26 (-0.03%)
+• USD/INR indicative: 92.78 (+0.52%)
+• US Dollar Index: 106.17 (+0.01%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
