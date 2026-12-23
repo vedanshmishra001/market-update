@@ -2,8 +2,25 @@ DAILY MARKET PULSE | 23 Dec 2026
 
 Markets at a glance
 
+India indices:
+• Nifty 50: 25,526.00 (-0.14%)
+• Sensex: 82,815.05 (-0.56%)
+• Nifty Bank: 62,990.50 (+0.13%)
+
+US indices:
+• S&P 500: 7,349.82 (+0.01%)
+• Nasdaq Composite: 24,912.29 (-0.42%)
+• Dow Jones: 49,951.75 (+0.31%)
+
+Commodities:
+• Gold futures: 3,618.30 (+0.30%)
+• Silver futures: 41.79 (+1.98%)
+• WTI crude futures: 81.34 (-3.56%)
+• Brent crude futures: 88.62 (-5.62%)
+
 Currencies:
-• USD/INR indicative: 92.78 (+0.44%)
+• USD/INR indicative: 92.83 (+0.50%)
+• US Dollar Index: 106.35 (+0.18%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
