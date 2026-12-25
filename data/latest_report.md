@@ -3,7 +3,7 @@ DAILY MARKET PULSE | 25 Dec 2026
 Markets at a glance
 
 Currencies:
-• USD/INR indicative: 92.83 (-0.02%)
+• USD/INR indicative: 92.93 (+0.09%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
