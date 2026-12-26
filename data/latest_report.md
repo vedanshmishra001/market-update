@@ -1,4 +1,4 @@
-DAILY MARKET PULSE | 25 Dec 2026
+DAILY MARKET PULSE | 26 Dec 2026
 
 Markets at a glance
 
