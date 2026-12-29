@@ -1,21 +1,13 @@
-DAILY MARKET PULSE | 28 Dec 2026
+DAILY MARKET PULSE | 29 Dec 2026
 
 Markets at a glance
 
-US indices:
-• S&P 500: 7,418.97 (-0.16%)
-• Nasdaq Composite: 25,090.63 (-0.38%)
-• Dow Jones: 50,481.92 (-0.11%)
-
-Commodities:
-• Gold futures: 3,607.60 (-1.07%)
-• Silver futures: 42.08 (-0.82%)
-• WTI crude futures: 80.20 (-0.90%)
-• Brent crude futures: 88.15 (-2.92%)
+India indices:
+• Nifty 50: 25,295.80 (-0.37%)
+• Nifty Bank: 63,150.20 (-0.38%)
 
 Currencies:
-• USD/INR indicative: 93.48 (+0.68%)
-• US Dollar Index: 106.44 (+0.36%)
+• USD/INR indicative: 93.70 (+0.92%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
