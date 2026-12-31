@@ -3,24 +3,24 @@ DAILY MARKET PULSE | 31 Dec 2026
 Markets at a glance
 
 India indices:
-• Nifty 50: 25,078.65 (-0.78%)
-• Sensex: 81,642.69 (-0.66%)
-• Nifty Bank: 62,653.45 (-0.31%)
+• Nifty 50: 25,309.90 (+0.92%)
+• Sensex: 82,115.24 (+0.70%)
+• Nifty Bank: 62,959.55 (+0.49%)
 
 US indices:
-• S&P 500: 7,331.44 (-0.84%)
-• Nasdaq Composite: 24,729.82 (-0.83%)
-• Dow Jones: 49,962.51 (-0.98%)
+• S&P 500: 7,232.73 (-1.35%)
+• Nasdaq Composite: 24,342.79 (-1.57%)
+• Dow Jones: 49,325.97 (-1.27%)
 
 Commodities:
-• Gold futures: 3,521.60 (-1.20%)
-• Silver futures: 40.34 (-1.93%)
-• WTI crude futures: 77.74 (-1.51%)
-• Brent crude futures: 85.87 (-3.92%)
+• Gold futures: 3,590.80 (+1.62%)
+• Silver futures: 42.58 (+5.74%)
+• WTI crude futures: 80.56 (+5.50%)
+• Brent crude futures: 89.49 (+2.83%)
 
 Currencies:
-• USD/INR indicative: 93.57 (+0.08%)
-• US Dollar Index: 106.98 (+0.16%)
+• USD/INR indicative: 93.58 (+0.01%)
+• US Dollar Index: 107.42 (+0.39%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
