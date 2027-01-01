@@ -2,25 +2,8 @@ DAILY MARKET PULSE | 01 Jan 2027
 
 Markets at a glance
 
-India indices:
-• Nifty 50: 25,309.90 (+0.92%)
-• Sensex: 82,115.24 (+0.70%)
-• Nifty Bank: 62,959.55 (+0.49%)
-
-US indices:
-• S&P 500: 7,265.61 (-0.90%)
-• Nasdaq Composite: 24,493.17 (-0.96%)
-• Dow Jones: 49,520.78 (-0.88%)
-
-Commodities:
-• Gold futures: 3,588.90 (+1.56%)
-• Silver futures: 42.54 (+5.63%)
-• WTI crude futures: 80.64 (+5.61%)
-• Brent crude futures: 90.26 (+3.71%)
-
 Currencies:
-• USD/INR indicative: 93.68 (+0.12%)
-• US Dollar Index: 107.45 (+0.42%)
+• USD/INR indicative: 93.56 (-0.13%)
 
 Headlines to watch
 • Bank of Canada’s Macklem warns global resilience ‘under strain’ - Lethbridge News Now (Lethbridge News Now)
