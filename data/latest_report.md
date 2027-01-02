@@ -1,6 +1,10 @@
-DAILY MARKET PULSE | 01 Jan 2027
+DAILY MARKET PULSE | 02 Jan 2027
 
 Markets at a glance
+
+India indices:
+• Nifty 50: 25,275.50 (-0.14%)
+• Sensex: 82,154.55 (-0.12%)
 
 Currencies:
 • USD/INR indicative: 93.56 (-0.13%)
